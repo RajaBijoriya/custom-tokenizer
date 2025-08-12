@@ -1,0 +1,264 @@
+{
+  "vocab": {
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<SOS>": 2,
+    "<EOS>": 3,
+    "<SEP>": 4,
+    "h": 5,
+    "e": 6,
+    "l": 7,
+    "o</w>": 8,
+    "w": 9,
+    "o": 10,
+    "r": 11,
+    "d</w>": 12,
+    "t": 13,
+    "i": 14,
+    "s</w>": 15,
+    "a</w>": 16,
+    "d": 17,
+    "m": 18,
+    "c": 19,
+    "p": 20,
+    "u": 21,
+    "a": 22,
+    "n</w>": 23,
+    "k": 24,
+    "n": 25,
+    "z": 26,
+    ".</w>": 27,
+    "e</w>": 28,
+    "f": 29,
+    "!</w>": 30,
+    "to": 31,
+    "tok": 32,
+    "toke": 33,
+    "token": 34,
+    "tokeni": 35,
+    "tokeniz": 36,
+    "he": 37,
+    "hel": 38,
+    "hell": 39,
+    "hello</w>": 40,
+    "or": 41,
+    "is</w>": 42,
+    "tokenize": 43,
+    "tokenizer": 44,
+    "wor": 45,
+    "worl": 46,
+    "world</w>": 47,
+    "th": 48,
+    "this</w>": 49,
+    "de": 50,
+    "dem": 51,
+    "demo</w>": 52,
+    "cor": 53,
+    "corp": 54,
+    "corpu": 55,
+    "corpus</w>": 56,
+    "to</w>": 57,
+    "tr": 58,
+    "tra": 59,
+    "trai": 60,
+    "train</w>": 61,
+    "tokenizer.</w>": 62,
+    "tokenizers</w>": 63,
+    "ar": 64,
+    "are</w>": 65,
+    "fu": 66,
+    "fun": 67,
+    "fun!</w>": 68,
+    "tokeniza": 69,
+    "tokenizat": 70,
+    "tokenizati": 71,
+    "tokenizatio": 72,
+    "tokenization": 73,
+    "tokenization.</w>": 74
+  },
+  "merges": [
+    [
+      "t",
+      "o"
+    ],
+    [
+      "to",
+      "k"
+    ],
+    [
+      "tok",
+      "e"
+    ],
+    [
+      "toke",
+      "n"
+    ],
+    [
+      "token",
+      "i"
+    ],
+    [
+      "tokeni",
+      "z"
+    ],
+    [
+      "h",
+      "e"
+    ],
+    [
+      "he",
+      "l"
+    ],
+    [
+      "hel",
+      "l"
+    ],
+    [
+      "hell",
+      "o</w>"
+    ],
+    [
+      "o",
+      "r"
+    ],
+    [
+      "i",
+      "s</w>"
+    ],
+    [
+      "tokeniz",
+      "e"
+    ],
+    [
+      "tokenize",
+      "r"
+    ],
+    [
+      "w",
+      "or"
+    ],
+    [
+      "wor",
+      "l"
+    ],
+    [
+      "worl",
+      "d</w>"
+    ],
+    [
+      "t",
+      "h"
+    ],
+    [
+      "th",
+      "is</w>"
+    ],
+    [
+      "d",
+      "e"
+    ],
+    [
+      "de",
+      "m"
+    ],
+    [
+      "dem",
+      "o</w>"
+    ],
+    [
+      "c",
+      "or"
+    ],
+    [
+      "cor",
+      "p"
+    ],
+    [
+      "corp",
+      "u"
+    ],
+    [
+      "corpu",
+      "s</w>"
+    ],
+    [
+      "t",
+      "o</w>"
+    ],
+    [
+      "t",
+      "r"
+    ],
+    [
+      "tr",
+      "a"
+    ],
+    [
+      "tra",
+      "i"
+    ],
+    [
+      "trai",
+      "n</w>"
+    ],
+    [
+      "tokenizer",
+      ".</w>"
+    ],
+    [
+      "tokenizer",
+      "s</w>"
+    ],
+    [
+      "a",
+      "r"
+    ],
+    [
+      "ar",
+      "e</w>"
+    ],
+    [
+      "f",
+      "u"
+    ],
+    [
+      "fu",
+      "n"
+    ],
+    [
+      "fun",
+      "!</w>"
+    ],
+    [
+      "tokeniz",
+      "a"
+    ],
+    [
+      "tokeniza",
+      "t"
+    ],
+    [
+      "tokenizat",
+      "i"
+    ],
+    [
+      "tokenizati",
+      "o"
+    ],
+    [
+      "tokenizatio",
+      "n"
+    ],
+    [
+      "tokenization",
+      ".</w>"
+    ]
+  ],
+  "specialTokens": {
+    "PAD": "<PAD>",
+    "UNK": "<UNK>",
+    "SOS": "<SOS>",
+    "EOS": "<EOS>",
+    "SEP": "<SEP>"
+  }
+}

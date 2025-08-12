@@ -1,0 +1,19 @@
+{
+  "name": "custom-tokenizer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/tokenizer.js",
+  "scripts": {
+    "train": "node src/train.js examples/small-corpus.txt models/tokenizer.json",
+    "start": "node src/server.js",
+    "cli": "node src/cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0"
+  }
+}

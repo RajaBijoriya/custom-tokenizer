@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tokenizer Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1 class="title">Custom Tokenizer — Demo</h1>
+      <p class="subtitle">Encode text to token ids and decode ids back to text</p>
+    </header>
+
+    <section class="panel">
+      <label class="label">Input Text</label>
+      <textarea id="inputText" class="textarea" placeholder="Type or paste some text...">Hello tokenizer demo!</textarea>
+
+      <div class="controls">
+        <button id="encodeBtn" class="btn primary">Encode</button>
+        <button id="decodeBtn" class="btn">Decode (from IDs)</button>
+        <button id="mockBtn" class="btn subtle">Mock Local (no server)</button>
+      </div>
+
+      <label class="label">IDs (comma separated)</label>
+      <input id="idsInput" class="input" placeholder="e.g. 3,5,2,10" />
+
+      <div class="outputs">
+        <div>
+          <h3>Encoded IDs</h3>
+          <pre id="idsOut" class="output">—</pre>
+        </div>
+        <div>
+          <h3>Decoded Text</h3>
+          <pre id="decodedOut" class="output">—</pre>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>Note:</strong> This frontend expects API endpoints <code>/api/encode</code> and <code>/api/decode</code>.
+        Use the demo server or wire these endpoints to your tokenizer model.
+      </div>
+    </section>
+
+    <!-- Include Font Awesome in your head tag -->
+<!-- Include Font Awesome in your head tag -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<footer class="footer">
+  <small>
+    Created by Raja Bijoriya 🤖 |
+    <a href="https://linkedin.com/in/raja-bijoriya" target="_blank" class="linkedin">
+      <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="https://github.com/RajaBijoriya" target="_blank" class="github">
+      <i class="fab fa-github"></i>
+    </a>
+    <a href="https://twitter.com/@RajaBijoriya" target="_blank" class="twitter">
+      <i class="fab fa-twitter"></i>
+    </a>
+  </small>
+</footer>
+
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

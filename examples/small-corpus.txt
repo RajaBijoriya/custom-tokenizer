@@ -1,0 +1,4 @@
+Hello world
+This is a demo corpus to train tokenizer.
+Tokenizers are fun!
+Hello tokenization.
